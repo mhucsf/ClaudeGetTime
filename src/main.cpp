@@ -9,17 +9,32 @@ struct city_info {
     std::string_view timezone;
 };
 
-constexpr std::array<city_info, 10> cities{{
-    {"San Francisco",        "America/Los_Angeles"},
-    {"Vancouver",            "America/Vancouver"},
-    {"Chicago",              "America/Chicago"},
-    {"New York",             "America/New_York"},
-    {"London",               "Europe/London"},
-    {"Milan",                "Europe/Rome"},
-    {"Wayne, Pennsylvania",  "America/New_York"},
-    {"High Springs, Florida","America/New_York"},
-    {"Shenzhen, China",      "Asia/Shanghai"},
-    {"Melbourne, Australia", "Australia/Melbourne"},
+constexpr std::array<city_info, 25> cities{{
+    {"Tokyo",        "Asia/Tokyo"},
+    {"Delhi",        "Asia/Kolkata"},
+    {"Shanghai",     "Asia/Shanghai"},
+    {"Dhaka",        "Asia/Dhaka"},
+    {"São Paulo",    "America/Sao_Paulo"},
+    {"Cairo",        "Africa/Cairo"},
+    {"Mexico City",  "America/Mexico_City"},
+    {"Beijing",      "Asia/Shanghai"},
+    {"Mumbai",       "Asia/Kolkata"},
+    {"Osaka",        "Asia/Tokyo"},
+    {"Chongqing",    "Asia/Shanghai"},
+    {"Karachi",      "Asia/Karachi"},
+    {"Istanbul",     "Europe/Istanbul"},
+    {"Kinshasa",     "Africa/Kinshasa"},
+    {"Lagos",        "Africa/Lagos"},
+    {"Buenos Aires", "America/Argentina/Buenos_Aires"},
+    {"Kolkata",      "Asia/Kolkata"},
+    {"Manila",       "Asia/Manila"},
+    {"Tianjin",      "Asia/Shanghai"},
+    {"Guangzhou",    "Asia/Shanghai"},
+    {"Rio de Janeiro","America/Sao_Paulo"},
+    {"Lahore",       "Asia/Karachi"},
+    {"Bangalore",    "Asia/Kolkata"},
+    {"Moscow",       "Europe/Moscow"},
+    {"Shenzhen",     "Asia/Shanghai"},
 }};
 
 int main() {
