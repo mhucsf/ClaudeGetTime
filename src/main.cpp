@@ -2,6 +2,7 @@
 
 #include <array>
 #include <iostream>
+#include <ranges>
 #include <string_view>
 
 struct city_info {
@@ -39,8 +40,8 @@ constexpr std::array<city_info, 25> cities{{
 
 int main() {
     std::cout << "Select a city to display the current time:\n\n";
-    for (std::size_t i = 0; i < cities.size(); ++i) {
-        std::cout << "  " << (i + 1) << ". " << cities[i].name << "\n";
+    for (auto [i, city] : cities | std::views::enumerate) {
+        std::cout << "  " << (i + 1) << ". " << city.name << "\n";
     }
 
     std::cout << "\nEnter choice (1-" << cities.size() << "): ";
